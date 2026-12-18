@@ -1,7 +1,7 @@
 # Homebrew tap
 
 ```bash
-brew install --cask sirnax/tap/bakerling
+brew install --cask sirnax/bakerling/bakerling
 ```
 
 [Bakerling](https://bakerling.com/) rewrites selected text into a stronger AI prompt, anywhere on your Mac.
