@@ -1,8 +1,18 @@
-# Homebrew tap
+# Bakerling for Homebrew
+
+[Bakerling](https://bakerling.com/) is dictation for Mac that works in any app. Hold Fn and talk, and your
+words go in wherever your cursor is. It also tidies up rough AI prompts.
 
 ```bash
-brew install --cask sirnax/bakerling/bakerling
+brew install --cask bakerling/tap/bakerling
 ```
 
-[Bakerling](https://bakerling.com/) rewrites selected text into a stronger AI prompt, anywhere on your Mac.
-The cask is updated automatically after each release.
+It runs on Apple silicon and Intel Macs with macOS 13.3 or later. Once installed, Bakerling updates itself.
+
+To remove it, along with its settings and history:
+
+```bash
+brew uninstall --zap --cask bakerling
+```
+
+The cask in this tap is updated automatically after each release. For help, see [bakerling.com](https://bakerling.com/#questions).
