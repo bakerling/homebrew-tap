@@ -4,7 +4,7 @@ cask "bakerling" do
 
   url "https://api.bakerling.com/download/Bakerling-#{version}-universal.dmg"
   name "Bakerling"
-  desc "Rewrites selected text into a stronger AI prompt, anywhere on your Mac"
+  desc "Dictation that works in any app"
   homepage "https://bakerling.com/"
 
   livecheck do
