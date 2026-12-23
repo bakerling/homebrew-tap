@@ -1,6 +1,6 @@
 cask "bakerling" do
-  version "0.9.1"
-  sha256 "e57ae2a092d3411f4e49d2b72f6245c8d7314abcad1d1d50e3a115eba5bea2fa"
+  version "0.9.2"
+  sha256 "e08bcee86e85f4a5d25dfae2db37e9b8ae881196ce171c6b3b5e09e5ee3eda5f"
 
   url "https://api.bakerling.com/download/Bakerling-#{version}-universal.dmg"
   name "Bakerling"
